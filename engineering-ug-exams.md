@@ -6,7 +6,7 @@
 
 - JEE Advanced
 
-  - Main Page: <jeeadv.ac.in>
+  - Main Page: <https://jeeadv.ac.in/>
 
 - MHTCET
 
