@@ -36,7 +36,7 @@
 
 - NEET - MDS
 
-  - Counselling Notification + Candidate Activite + News and Events + Important Links https://mcc.nic.in/mds-counselling/
+  - Counselling Notification + Candidate Activite + News and Events + Important Links: https://mcc.nic.in/mds-counselling/
 
 - AIAPGET -
 
